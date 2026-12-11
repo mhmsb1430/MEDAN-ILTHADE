@@ -2,7 +2,7 @@ import {initializeApp} from 'https://www.gstatic.com/firebasejs/11.10.0/firebase
 import {getAuth,signInAnonymously} from 'https://www.gstatic.com/firebasejs/11.10.0/firebase-auth.js';
 import {getDatabase,ref,get,set,update,onValue,onChildAdded,push,serverTimestamp} from 'https://www.gstatic.com/firebasejs/11.10.0/firebase-database.js';
 import {firebaseConfig} from './config.js';
-import {fresh,action,view,A,B,C} from './engine.js?v=5';
+import {fresh,action,view,A,B,C} from './engine.js?v=6';
 export async function connect(receive,fail){
  if(!firebaseConfig.apiKey||!firebaseConfig.databaseURL)throw Error('يجب إعداد Firebase أولاً وفق دليل التشغيل');
  const app=initializeApp(firebaseConfig),auth=getAuth(app),db=getDatabase(app);
